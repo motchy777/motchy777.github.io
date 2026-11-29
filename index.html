@@ -3,42 +3,29 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>motchy777 のページ</title>
+<title>日本酒うんちく帳 | motchy777 のページ</title>
 <style>
   :root {
-    --bg: #faf6ef;
-    --ink: #2e2a26;
-    --muted: #7a7268;
-    --accent: #b4552d;
+    --bg: #f7f4ec;
+    --ink: #2b2b28;
+    --muted: #7d7668;
+    --accent: #31456b;
+    --accent2: #b4552d;
     --card: #ffffff;
-    --line: #e5ddd0;
+    --line: #e4dccb;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
     background: var(--bg);
     color: var(--ink);
     font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans CJK JP", sans-serif;
-    line-height: 1.8;
+    line-height: 1.85;
   }
   .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px 64px; }
-  header {
-    text-align: center;
-    padding: 72px 20px 40px;
-  }
-  header .mark {
-    font-size: 40px;
-    letter-spacing: 0.08em;
-  }
-  header h1 {
-    font-size: 30px;
-    font-weight: 700;
-    margin-top: 8px;
-  }
-  header p {
-    color: var(--muted);
-    margin-top: 8px;
-    font-size: 15px;
-  }
+  header { text-align: center; padding: 72px 20px 40px; }
+  header .mark { font-size: 42px; }
+  header h1 { font-size: 30px; font-weight: 700; margin-top: 8px; letter-spacing: 0.06em; }
+  header p { color: var(--muted); margin-top: 8px; font-size: 15px; }
   section {
     background: var(--card);
     border: 1px solid var(--line);
@@ -46,36 +33,22 @@
     padding: 28px 32px;
     margin-top: 24px;
   }
-  section h2 {
+  section > h2 {
     font-size: 19px;
     color: var(--accent);
     border-bottom: 2px solid var(--line);
     padding-bottom: 8px;
-    margin-bottom: 16px;
+    margin-bottom: 8px;
   }
-  section p { font-size: 15.5px; }
-  ul.interests { list-style: none; }
-  ul.interests li {
-    padding: 10px 0;
-    border-bottom: 1px dashed var(--line);
-    font-size: 15.5px;
-  }
-  ul.interests li:last-child { border-bottom: none; }
-  ul.interests .label {
-    display: inline-block;
-    min-width: 7em;
-    font-weight: 700;
-    color: var(--accent);
-  }
+  section p.intro { font-size: 15.5px; }
+  .item { padding: 14px 0; border-bottom: 1px dashed var(--line); }
+  .item:last-child { border-bottom: none; }
+  .item h3 { font-size: 16.5px; color: var(--accent2); margin-bottom: 4px; }
+  .item p { font-size: 15px; }
   ul.news { list-style: none; font-size: 15px; }
   ul.news li { padding: 6px 0; }
   ul.news time { color: var(--muted); margin-right: 12px; }
-  footer {
-    text-align: center;
-    color: var(--muted);
-    font-size: 13px;
-    margin-top: 40px;
-  }
+  footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 40px; }
   @media (max-width: 560px) {
     section { padding: 22px 20px; }
     header { padding-top: 48px; }
@@ -84,35 +57,85 @@
 </head>
 <body>
   <header>
-    <div class="mark">🎸</div>
-    <h1>motchy777 のページ</h1>
-    <p>ようこそ。これはサンプルページです。</p>
+    <div class="mark">🍶</div>
+    <h1>日本酒うんちく帳</h1>
+    <p>飲むときにちょっと話せる、日本酒の小さな知識を集めました。</p>
   </header>
 
   <div class="wrap">
     <section>
-      <h2>このサイトについて</h2>
-      <p>
-        GitHub Pages を使って無料で公開している個人サイトです。
-        ここに自己紹介や、日々の記録、好きなものの紹介などを書いていく予定です。
-        文章やデザインは少しずつ変えていけます。
-      </p>
+      <h2>原料と造り</h2>
+      <div class="item">
+        <h3>原料は「米・米麹・水」</h3>
+        <p>清酒の原料は米と米麹と水。麹が米のでんぷんを糖に変え、酵母がその糖をアルコールに変える「並行複発酵」という、世界でも珍しい造り方でできています。ビールもワインも真似できない、日本酒ならではの仕組みです。</p>
+      </div>
+      <div class="item">
+        <h3>精米歩合は「残った割合」</h3>
+        <p>精米歩合60%とは、米を40%削って60%残したという意味。吟醸酒は60%以下、大吟醸酒は50%以下と決められています。ただし、削れば必ず美味しくなるわけではなく、最近はあえて高精米にしない個性派も増えています。</p>
+      </div>
+      <div class="item">
+        <h3>「純米」と名乗れる条件</h3>
+        <p>純米酒は米・米麹・水だけで造った酒。醸造アルコールを加えた本醸造などでは、添加できる量は白米の重さの10%以下と決められています。アルコール添加は悪者ではなく、香りを引き出し味をすっきりさせる技術でもあります。</p>
+      </div>
+      <div class="item">
+        <h3>酒米の王様・山田錦</h3>
+        <p>酒造好適米の代表が山田錦。粒が大きく、中心に「心白」という白い部分があるのが特徴で、食用米よりたんぱく質が少なく雑味が出にくいとされます。最高級とされるのは兵庫県産です。</p>
+      </div>
     </section>
 
     <section>
-      <h2>興味のあること</h2>
-      <ul class="interests">
-        <li><span class="label">ギター</span>レッスンに通いながら練習中</li>
-        <li><span class="label">読書</span>図書館で本を借りるのが習慣</li>
-        <li><span class="label">資格の勉強</span>簿記と危険物取扱者の合格を目指して勉強中</li>
-        <li><span class="label">料理</span>週末に作り置きをするのが楽しみ</li>
-        <li><span class="label">音楽</span>ライブに行くのが好き</li>
-      </ul>
+      <h2>味わいの目安</h2>
+      <div class="item">
+        <h3>日本酒度は甘辛の「目安」でしかない</h3>
+        <p>日本酒度は比重の指標で、プラスが辛口寄り、マイナスが甘口寄り。ただし実際に甘く感じるかは酸度とのバランス次第で、日本酒度が同じでも味わいはかなり違います。ラベルの数字は入口の手がかり程度に。</p>
+      </div>
+      <div class="item">
+        <h3>しぼりたての部位で名前が変わる</h3>
+        <p>もろみをしぼるとき、最初に自然に垂れてくる部分が「あらばしり」、真ん中の最もバランスが良い部分が「中取り（中汲み）」、最後に圧力をかけてしぼる部分が「責め」。同じタンクの酒でも、部位で味が変わります。</p>
+      </div>
+      <div class="item">
+        <h3>水の代わりに酒で仕込む「貴醸酒」</h3>
+        <p>仕込み水の一部に清酒を使うのが貴醸酒。1973年に国税庁の醸造試験所で生まれた造りで、濃厚で甘みのある味わいになります。「酒で酒を仕込む」という贅沢な発想です。</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>火入れと生酒</h2>
+      <div class="item">
+        <h3>生酒・生貯蔵・生詰めの違い</h3>
+        <p>火入れ（加熱殺菌）を一度もしないのが「生酒」。貯蔵中は生で、出荷前に一度だけ火入れするのが「生貯蔵酒」。しぼってすぐ火入れし、瓶詰めのときはしないのが「生詰め酒」。火入れの回数とタイミングで名前が決まります。</p>
+      </div>
+      <div class="item">
+        <h3>ひやおろしは「冷や」のまま「卸す」</h3>
+        <p>冬に仕込み春先にしぼって一度火入れし、夏のあいだ蔵で寝かせ、秋になって二度目の火入れをせずに出荷するのが「ひやおろし」。涼しくなった蔵の温度のまま卸す、というのが名前の由来です。</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>温度と楽しみ方</h2>
+      <div class="item">
+        <h3>燗には5度刻みの名前がある</h3>
+        <p>日向燗（約30℃）、人肌燗（約35℃）、ぬる燗（約40℃）、上燗（約45℃）、熱燗（約50℃）、飛び切り燗（55℃以上）。温度の呼び名がこれだけ細かいのも日本酒ならでは。同じ酒でも温度で香りの開き方が変わります。</p>
+      </div>
+      <div class="item">
+        <h3>日本酒の日は10月1日</h3>
+        <p>十二支の「酉」はもともと酒壺をかたどった象形文字で、「酒」という字にも入っています。新米の収穫と酒造りの始まりの時期でもあることから、10月1日が「日本酒の日」になりました。</p>
+      </div>
+      <div class="item">
+        <h3>一合は約180ml</h3>
+        <p>一合は約180ml、四合瓶は720ml、一升瓶は1.8リットル（一升＝十合）。もとは枡ではかった量の名残です。茶色い瓶が多いのは、紫外線で香りが傷むのを防ぐため。開けたら冷蔵庫で早めに飲むのが基本です。</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>お気に入り</h2>
+      <p class="intro">茨城県常陸太田市の岡部酒造「松盛」。水戸や常陸太田に行くたびに気になる銘柄です。</p>
     </section>
 
     <section>
       <h2>お知らせ</h2>
       <ul class="news">
+        <li><time>2026-11-29</time>「日本酒うんちく帳」としてページを作り直しました</li>
         <li><time>2026-11-29</time>サイトを公開しました</li>
       </ul>
     </section>
