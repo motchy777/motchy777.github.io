@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>motchy777 のページ</title>
+<style>
+  :root {
+    --bg: #faf6ef;
+    --ink: #2e2a26;
+    --muted: #7a7268;
+    --accent: #b4552d;
+    --card: #ffffff;
+    --line: #e5ddd0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans CJK JP", sans-serif;
+    line-height: 1.8;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px 64px; }
+  header {
+    text-align: center;
+    padding: 72px 20px 40px;
+  }
+  header .mark {
+    font-size: 40px;
+    letter-spacing: 0.08em;
+  }
+  header h1 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-top: 8px;
+  }
+  header p {
+    color: var(--muted);
+    margin-top: 8px;
+    font-size: 15px;
+  }
+  section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 28px 32px;
+    margin-top: 24px;
+  }
+  section h2 {
+    font-size: 19px;
+    color: var(--accent);
+    border-bottom: 2px solid var(--line);
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+  }
+  section p { font-size: 15.5px; }
+  ul.interests { list-style: none; }
+  ul.interests li {
+    padding: 10px 0;
+    border-bottom: 1px dashed var(--line);
+    font-size: 15.5px;
+  }
+  ul.interests li:last-child { border-bottom: none; }
+  ul.interests .label {
+    display: inline-block;
+    min-width: 7em;
+    font-weight: 700;
+    color: var(--accent);
+  }
+  ul.news { list-style: none; font-size: 15px; }
+  ul.news li { padding: 6px 0; }
+  ul.news time { color: var(--muted); margin-right: 12px; }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 40px;
+  }
+  @media (max-width: 560px) {
+    section { padding: 22px 20px; }
+    header { padding-top: 48px; }
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div class="mark">🎸</div>
+    <h1>motchy777 のページ</h1>
+    <p>ようこそ。これはサンプルページです。</p>
+  </header>
+
+  <div class="wrap">
+    <section>
+      <h2>このサイトについて</h2>
+      <p>
+        GitHub Pages を使って無料で公開している個人サイトです。
+        ここに自己紹介や、日々の記録、好きなものの紹介などを書いていく予定です。
+        文章やデザインは少しずつ変えていけます。
+      </p>
+    </section>
+
+    <section>
+      <h2>興味のあること</h2>
+      <ul class="interests">
+        <li><span class="label">ギター</span>レッスンに通いながら練習中</li>
+        <li><span class="label">読書</span>図書館で本を借りるのが習慣</li>
+        <li><span class="label">資格の勉強</span>簿記と危険物取扱者の合格を目指して勉強中</li>
+        <li><span class="label">料理</span>週末に作り置きをするのが楽しみ</li>
+        <li><span class="label">音楽</span>ライブに行くのが好き</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>お知らせ</h2>
+      <ul class="news">
+        <li><time>2026-11-29</time>サイトを公開しました</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>© 2026 motchy777</p>
+    </footer>
+  </div>
+</body>
+</html>
