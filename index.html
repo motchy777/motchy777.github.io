@@ -51,6 +51,10 @@
   ul.news { list-style: none; font-size: 15px; }
   ul.news li { padding: 6px 0; }
   ul.news time { color: var(--muted); margin-right: 12px; }
+  table.brew { width: 100%; border-collapse: collapse; font-size: 15px; margin-top: 12px; }
+  table.brew th, table.brew td { border-bottom: 1px solid var(--line); padding: 7px 8px; text-align: left; }
+  table.brew th { color: var(--accent); font-size: 14px; }
+  p.src { color: var(--muted); font-size: 13px; margin-top: 12px; }
   footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 40px; }
   @media (max-width: 560px) {
     section { padding: 22px 20px; }
@@ -131,6 +135,56 @@
     </section>
 
     <section>
+      <h2>茨城県の酒蔵</h2>
+      <p class="intro">茨城県内の清酒の蔵元は39蔵。県北から県南まで、各地に蔵があります。代表銘柄の「—」は、出典の資料上で代表銘柄欄が空欄だったものです。</p>
+      <table class="brew">
+        <thead><tr><th>蔵元</th><th>代表銘柄</th><th>市町村</th></tr></thead>
+        <tbody>
+        <tr><td>菊乃香酒造（株）</td><td>—</td><td>日立市</td></tr>
+        <tr><td>（資）椎名酒造店</td><td>富久心</td><td>日立市</td></tr>
+        <tr><td>森島酒造（株）</td><td>富士大観</td><td>日立市</td></tr>
+        <tr><td>嶋崎酒造（株）</td><td>玉の雫</td><td>日立市</td></tr>
+        <tr><td>（資）井坂酒造店</td><td>日乃出鶴</td><td>常陸太田市</td></tr>
+        <tr><td>檜山酒造（株）</td><td>光圀</td><td>常陸太田市</td></tr>
+        <tr><td>（株）剛烈酒造</td><td>剛烈</td><td>常陸太田市</td></tr>
+        <tr><td>岡部（名）</td><td>松盛</td><td>常陸太田市</td></tr>
+        <tr><td>根本酒造（株）</td><td>久慈の山</td><td>常陸大宮市</td></tr>
+        <tr><td>浅川酒造（株）</td><td>—</td><td>常陸大宮市</td></tr>
+        <tr><td>珂北酒造（有）</td><td>常陽旭桜</td><td>大子町</td></tr>
+        <tr><td>（株）家久長本店</td><td>家久長</td><td>大子町</td></tr>
+        <tr><td>木内酒造（資）</td><td>菊盛</td><td>那珂市</td></tr>
+        <tr><td>吉久保酒造（株）</td><td>一品</td><td>水戸市</td></tr>
+        <tr><td>明利酒類（株）</td><td>副将軍</td><td>水戸市</td></tr>
+        <tr><td>（株）笹目宗兵衞商店</td><td>二波山松緑</td><td>笠間市</td></tr>
+        <tr><td>磯蔵酒造</td><td>稲里</td><td>笠間市</td></tr>
+        <tr><td>須藤本家（株）</td><td>郷乃譽</td><td>笠間市</td></tr>
+        <tr><td>（株）月の井酒造店</td><td>月の井</td><td>大洗町</td></tr>
+        <tr><td>村井醸造（株）</td><td>公明（こうめい）</td><td>桜川市</td></tr>
+        <tr><td>（株）西岡本店</td><td>花の井</td><td>桜川市</td></tr>
+        <tr><td>石岡酒造（株）</td><td>筑波</td><td>石岡市</td></tr>
+        <tr><td>府中誉（株）</td><td>渡舟</td><td>石岡市</td></tr>
+        <tr><td>（資）廣瀬商店</td><td>白菊</td><td>石岡市</td></tr>
+        <tr><td>藤田酒造店</td><td>富士泉</td><td>石岡市</td></tr>
+        <tr><td>来福酒造（株）</td><td>来福</td><td>筑西市</td></tr>
+        <tr><td>結城酒造（株）</td><td>富久福</td><td>結城市</td></tr>
+        <tr><td>（株）武勇</td><td>武勇</td><td>結城市</td></tr>
+        <tr><td>野村釀造（株）</td><td>紬美人</td><td>常総市</td></tr>
+        <tr><td>（株）山中酒造店</td><td>一人娘</td><td>常総市</td></tr>
+        <tr><td>（株）竹村酒造店</td><td>京の夢</td><td>常総市</td></tr>
+        <tr><td>青木酒造（株）</td><td>御慶事</td><td>古河市</td></tr>
+        <tr><td>萩原酒造（株）</td><td>徳正宗</td><td>境町</td></tr>
+        <tr><td>稲葉酒造</td><td>男女川</td><td>つくば市</td></tr>
+        <tr><td>（資）浦里酒造店</td><td>霧筑波</td><td>つくば市</td></tr>
+        <tr><td>（株）田中酒造店</td><td>君萬代</td><td>取手市</td></tr>
+        <tr><td>金門酒造（株）</td><td>金門</td><td>取手市</td></tr>
+        <tr><td>（株）岡田酒造店</td><td>牡丹正宗</td><td>龍ケ崎市</td></tr>
+        <tr><td>愛友酒造（株）</td><td>愛友</td><td>潮来市</td></tr>
+        </tbody>
+      </table>
+      <p class="src">出典：関東信越国税局「酒蔵マップ（茨城県・清酒）」（令和3年6月現在）</p>
+    </section>
+
+    <section>
       <h2>味わいの目安</h2>
       <div class="item">
         <h3>日本酒度は甘辛の「目安」でしかない</h3>
@@ -192,6 +246,7 @@
     <section>
       <h2>お知らせ</h2>
       <ul class="news">
+        <li><time>2026-12-07</time>「茨城県の酒蔵」の項目を追加しました</li>
         <li><time>2026-12-04</time>新しいページ「ながらスマホをなくすために」を追加しました</li>
         <li><time>2026-12-01</time>「茨城県と長野県の酒米」に幻の酒米「渡船（短稈渡船）」の項目を追加しました</li>
         <li><time>2026-12-01</time>「酒米の詳しい分析」「茨城県と長野県の酒米」の項目を追加しました</li>
